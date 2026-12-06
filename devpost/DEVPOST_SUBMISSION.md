@@ -4,7 +4,7 @@
 - **Project Name:** `VoltBench SPECS`
 - **Elevator Pitch (200 chars):** Hands-free spatial PCB soldering assistant for SPECS smart glasses (`37° × 32°` FOV): pad-locked voltage telemetry, UIKit 4.0 pinch controls, and peripheral audio/arrow safety cues.
 - **GitHub Repository:** https://github.com/briantrivo/voltbench-specs
-- **Demo Video (< 3 min):** `demo/voltbench_specs_demo_1080p.mp4` (`~66s`, `1920×1080 H.264 + AAC` narrated walk-through in `SPECS 27` Interactive Preview -> upload to YouTube before final Devpost submit)
+- **Demo Video (< 3 min):** https://youtu.be/ykblz4_yCdY (`66s`, `1920×1080 H.264 + AAC` in `SPECS 27` Interactive Preview; local source: `demo/voltbench_specs_demo_1080p.mp4`)
 - **Built With:** `snap-lens-studio`, `spectacles`, `typescript`, `uikit`, `spectacles-interaction-kit`, `leaf`
 
 ## Inspiration
