@@ -21,3 +21,12 @@ While soldering or probing fine-pitch electronics, glancing up from a `350°C` i
 - **Zero-error TypeScript (`RecompileTypeScriptTool: succeeded`)** across [`VoltBenchPanelUI.ts`](../VoltBenchSPECS/Assets/Scripts/VoltBenchPanelUI.ts), [`VoltBenchMain.ts`](../VoltBenchSPECS/Assets/Scripts/VoltBenchMain.ts), and [`UIKitHelpers.ts`](../VoltBenchSPECS/Assets/Scripts/UIKitHelpers.ts).
 - **Design Brief**: Includes full AR design brief at [`devpost/design-brief.md`](design-brief.md).
 - **Verified End-to-End in Live Interactive Preview & LEAF**: Both live `PreviewInteractTool` simulation and automated **LEAF 4.0.1** scenario [`voltbench-full-flow`](../VoltBenchSPECS/Assets/Tests/VoltBenchFullFlowScenario.ts) (`DefaultLeafInteractor`) executed cleanly and passed all assertions (`Startup -> ProbePadButton -> NextPadButton 1..4 -> BenchPSUButton -> Board Verified -> ResetBenchButton`).
+
+## SPECS Judge Criteria & Verification Matrix
+| SPECS Design Criterion | Implementation in VoltBench SPECS | Automated & Live Verification |
+| :--- | :--- | :--- |
+| **Narrow `37° × 32°` FOV & Eye Comfort** | Compact PCB workbench anchored `~58–82 cm` away below eye level (`WorkbenchRoot Y=-16.5`) with single centered `VoltBenchHUD` (`Y=+2 cm`, `-7°` pitch). | Verified zero panel/PCB clipping across all 9 live `SPECS 27` (`Sunlit Room`) screenshots. |
+| **Hands-Free Micro-Interaction** | Oversized UIKit 4.0 `System3` capsule pinch buttons (`ProbePadButton`, `NextPadButton`, `ResetBenchButton`) + localized `BenchPSUButton` keeping arms low. | Live `PreviewInteractTool` trigger + LEAF `voltbench-full-flow` `DefaultLeafInteractor` pass (`0` UI overlaps). |
+| **Unobstructed Soldering Focus** | Bright additive telemetry + cyan `ActiveHalo` highlight ONLY the active solder pad; completed pads show concise emerald `DoneLED_0..3` indicators. | Verified sequential state transition `3V3 -> GND -> I2C SDA -> I2C SCL` in preview & LEAF. |
+| **Out-of-View Spatial Guidance** | On `4/4` completion, spatial two-tone continuity chime (`bench_chime.wav`) fires at `PSUStation` (`+35°` right) paired with animated amber `PsuChevron` (`CHECK PSU ->`). | Verified camera pan (`+32°` right) reveals `PSUStation`; `BenchPSUButton` clears alert to `Board Verified — 3.31V PSU Live`. |
+| **Code Quality & Judge Reproducibility** | Strictly typed TypeScript (`0` errors) + checked-in **Design Brief** ([`devpost/design-brief.md`](design-brief.md)) + 1-click LEAF E2E suite. | `RecompileTypeScriptTool: succeeded`; `run_leaf_scenario("voltbench-full-flow") -> status: succeeded`. |

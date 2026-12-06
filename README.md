@@ -18,4 +18,13 @@ Built for **Learn AR with SPECS** (`$2,500 USD`), designed specifically for Snap
 ## Project Structure
 - [`VoltBenchSPECS/`](VoltBenchSPECS) — Complete Snap Lens Studio `5.25.1` `.esproj` project (`Assets/Scripts/VoltBenchPanelUI.ts`, `VoltBenchMain.ts`, `UIKitHelpers.ts`, `Assets/Tests/VoltBenchFullFlowScenario.ts`, `LeafIndex.ts`, `Assets/Audio/bench_chime.wav`)
 - [`devpost/design-brief.md`](devpost/design-brief.md) — Spatial AR design brief, FOV math, comfort targets, preview stand-ins, and done criteria
+- [`devpost/DEVPOST_SUBMISSION.md`](devpost/DEVPOST_SUBMISSION.md) — Devpost judge criteria matrix, story, and submission metadata
 - [`screenshots/`](screenshots) — Captured live `SPECS 27` Interactive Preview frames across all states
+
+## SPECS Judge Criteria & Reproducibility
+| Criterion | How VoltBench SPECS Solves It | Verification |
+| :--- | :--- | :--- |
+| **`37° × 32°` FOV Discipline** | Anchors PCB at `58–82 cm` below eye level (`Y=-16.5`) and keeps telemetry on one `System3` panel (`Y=+2, pitch=-7°`). | Zero clipping across 9 `SPECS 27` live screenshots. |
+| **Hands-Free Ergonomics** | Low-arm UIKit 4.0 pinch capsules (`Verify Pad`, `Next Pad`, `Reset`, `PSU 3.3V`) with collider auto-fit (`fitElementCollider`). | `voltbench-full-flow` LEAF E2E scenario passes cleanly. |
+| **Out-of-View Spatial Cue** | Localized `bench_chime.wav` + animated amber `CHECK PSU ->` chevron guide the user `+35°` right to `PSUStation`. | Verified right-pan pinch clears alert to `Board Verified`. |
+| **Zero-Error Build** | Pure TypeScript (`VoltBenchMain.ts`, `VoltBenchPanelUI.ts`, `UIKitHelpers.ts`) + automated LEAF verification. | `RecompileTypeScriptTool: succeeded` (`0` errors). |
