@@ -1,0 +1,71 @@
+- !<AssetImportMetadata/86d29d34-3bcd-4da3-91df-776fb4665133>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 261daa5b-5c3b-411b-b3fc-97e8d95fd638
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 261daa5b-5c3b-411b-b3fc-97e8d95fd638
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 4a2082b2-f394-41c2-8ffd-ae1907bf1b3d
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/4a2082b2-f394-41c2-8ffd-ae1907bf1b3d>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: a484df5e-8be5-4475-a3bb-357ff0b598e4
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    activeHalo: false
+    benchPsuObject: false
+    chimeAudio: false
+    doneLed0: false
+    doneLed1: false
+    doneLed2: false
+    doneLed3: false
+    panelUI: false
+    psuChevron: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - panelUI: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      activeHalo: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      psuChevron: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      benchPsuObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      chimeAudio: !<reference.AudioComponent> 00000000-0000-0000-0000-000000000000
+      doneLed0: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      doneLed1: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      doneLed2: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      doneLed3: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input AssignableType_1 panelUI
+    - // @input SceneObject activeHalo
+    - // @input SceneObject psuChevron
+    - // @input SceneObject benchPsuObject
+    - // @input Component.AudioComponent chimeAudio
+    - // @input SceneObject doneLed0
+    - // @input SceneObject doneLed1
+    - // @input SceneObject doneLed2
+    - // @input SceneObject doneLed3

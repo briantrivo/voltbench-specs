@@ -1,0 +1,50 @@
+- !<AssetImportMetadata/9562d178-c7f6-4fa7-9cf0-6b44573112fa>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 47e72712-a7cf-4bd2-90eb-33573d91a7fa
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 47e72712-a7cf-4bd2-90eb-33573d91a7fa
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 5d1f0297-2034-407d-8e70-8602b0d2c835
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/5d1f0297-2034-407d-8e70-8602b0d2c835>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 9c55831d-971a-4ad6-aafa-9d213506e91a
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    panelDistanceCm: false
+    psuButtonMount: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - panelDistanceCm: !<float> 85.000000
+      psuButtonMount: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input float panelDistanceCm = 85
+    - // @input SceneObject psuButtonMount
